@@ -1,23 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import ContactCard from "./ContactCard";
+
+const contacts = [
+  {
+    name: "Alice Johnson",
+    email: "alice.johnson@example.com",
+    phone: "555-1234",
+    address: "123 Maple Street, Springfield"
+  },
+  {
+    name: "Bob Smith",
+    email: "bob.smith@example.com",
+    phone: "555-5678",
+    address: "456 Oak Avenue, Metropolis"
+  },
+  {
+    name: "Charlie Brown",
+    email: "charlie.brown@example.com",
+    phone: "555-8765",
+    address: "789 Pine Road, Gotham"
+  }
+];
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App"  style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "flex-start",
+        gap: "20px",             
+        marginTop: "50px"         
+      }}>
+      {contacts.map((contact, index) => (
+        <ContactCard
+          key={index}
+          name={contact.name}
+          email={contact.email}
+          phone={contact.phone}
+          address={contact.address}
+        />
+      ))}
     </div>
   );
 }

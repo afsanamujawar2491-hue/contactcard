@@ -1,0 +1,19 @@
+.contact-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px;
+  width: 350px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background-color: #9ecaf4;
+}
+
+.contact-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.4em;
+  text-align: center;
+}
+
+.contact-card p {
+  margin: 4px 0;
+}
