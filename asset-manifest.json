@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/afsanamujawar2491-hue/contactcard/static/css/main.7b439c36.css",
+    "main.js": "/afsanamujawar2491-hue/contactcard/static/js/main.c29ae9ba.js",
+    "static/js/453.7e6a3d73.chunk.js": "/afsanamujawar2491-hue/contactcard/static/js/453.7e6a3d73.chunk.js",
+    "index.html": "/afsanamujawar2491-hue/contactcard/index.html",
+    "main.7b439c36.css.map": "/afsanamujawar2491-hue/contactcard/static/css/main.7b439c36.css.map",
+    "main.c29ae9ba.js.map": "/afsanamujawar2491-hue/contactcard/static/js/main.c29ae9ba.js.map",
+    "453.7e6a3d73.chunk.js.map": "/afsanamujawar2491-hue/contactcard/static/js/453.7e6a3d73.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b439c36.css",
+    "static/js/main.c29ae9ba.js"
+  ]
+}
